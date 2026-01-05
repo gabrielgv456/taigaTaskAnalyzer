@@ -49,7 +49,7 @@ src/
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd zubairJamil
+   cd taigaTaskAnalyzer
    ```
 
 2. **Install dependencies**
